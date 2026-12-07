@@ -1,0 +1,8 @@
+this text file named warning.txt is made for a warning.
+(2026 (c))
+
+i didnt design any single security parameters at all,
+this is just a warning text file to warn you about some stuffs,
+and this Project only has the License Folder as its support.
+
+-made by Mobilarm64(@progamer-AS5)

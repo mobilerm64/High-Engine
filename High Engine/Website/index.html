@@ -1,0 +1,17 @@
+<!--the main canvas creator being supported by CSS and JS to help support and construct the Website-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>High Engine 0.0.1a</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="screen" width="400" height="300"></canvas>
+
+    <!-- 1. Define Module BEFORE app.js loads -->
+    <script src="script.js"></script>
+    <!-- 2. Load Emscripten's glue code SECOND -->
+    <script src="app.js"></script>
+</body>
+</html>

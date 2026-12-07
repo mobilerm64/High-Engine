@@ -1,0 +1,10 @@
+Copyright of (c) 2026-2027
+
+this text file is a Copyright file
+and this Game Engine production started at December 7 2026
+
+those who come by get a copy of the source code, has permissions
+to have but needs some of their text files to have credits
+on the engine.
+
+-made by Mobilarm64(@progamer-AS5)
