@@ -1,1 +1,0 @@
-//this is gonna be my new Graphic API header, it will be sent aswell on the Github Reposition for Open Source codes.

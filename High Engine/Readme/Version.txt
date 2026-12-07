@@ -1,8 +1,0 @@
-December 7 2026 (c) Copyright
-
-so this text file is to show you what Engine version it is and what is the Update about that version,
-this is just the Update log for Github stalkers who stalks me but i dont mind since i update the repo everytime i update the game
-so here is the thing you have been waiting for,
-the Version and Update log:
-
-Version 0.0.1a or 0.0.1 alpha - it is the newly pre-released version of the Game Engine where it doesnt yet support that much features compared to more updates later
